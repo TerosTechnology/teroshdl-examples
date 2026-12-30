@@ -6,6 +6,7 @@
 - Project manager:
     * [cocotb](/project_manager/cocotb)
     * [VUnit](/project_manager/vunit)
+    * [Tang Nano 9K](/project_manager/tang_nano_9k)
 
 - Documenter:
     * [Bitfield](/documenter/bitfield)

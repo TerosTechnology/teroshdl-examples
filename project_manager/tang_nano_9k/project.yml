@@ -1,0 +1,22 @@
+name: project_tang_nano_9k
+toplevel: "blinky.v"
+files:
+  - name: "blinky.v"
+    file_type: "verilogSource-2005"
+    is_include_file: false
+  - name: "tang_nano_9k.cst"
+    file_type: CST
+    is_include_file: false
+configuration:
+  tools:
+    general:
+      select_tool: yosys
+    yosys:
+      synthesis_target: gowin
+      gowin_device_family: gw1n
+      gowin_output_json: synth_out.json
+    nextpnr:
+      target_family: gowin
+      gowin_device: GW1NR-LV9QN88PC6/I5
+      gowin_family: GW1N-9C
+      freq: 27
